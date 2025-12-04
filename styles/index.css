@@ -1,0 +1,59 @@
+#wrap {border: 1px solid #000; width: 440px; height: 956px;
+    margin: 0 auto; padding: 50px 0; position: relative;}
+#wrap header {}
+#wrap header .top_menu {
+    display: flex; flex-flow: row nowrap;
+    justify-content: space-between; padding: 15px 15px;
+}
+#wrap header .top_menu h1 {
+    font-size: 1.25rem; font-weight: 600;
+}
+#wrap header .top_menu .right_menu {}
+#wrap header .top_menu .right_menu img {}
+#wrap .date {
+    display: flex; flex-flow: row nowrap;
+    justify-content: space-between; align-items: center;
+    padding: 20px 15px; font-size: 0.75rem; text-align: center; color: #444;
+}
+#wrap .date .sun {}
+#wrap .date .sun li {margin: 5px;}
+#wrap .date .mon {}
+#wrap .date .mon li {margin: 5px;}
+#wrap .date .tue {}
+#wrap .date .tue li {margin: 5px;}
+#wrap .date .wed {}
+#wrap .date .wed li {margin: 5px;}
+#wrap .date .thu {}
+#wrap .date .thu li {margin: 5px; color: #000; font-weight: 500;}
+#wrap .date .thu .today {}
+#wrap .date .fri {}
+#wrap .date .fri li {margin: 5px;}
+#wrap .date .sat {}
+#wrap .date .sat li {margin: 5px;}
+#wrap main {padding: 30px 15px;}
+#wrap main .list {}
+#wrap main .list .list1 {
+    display: flex; align-items: center; gap: 10px;
+    border-bottom: 0.5px solid #ccc; padding-bottom: 15px;
+    font-size: 0.938rem; margin-bottom: 20px;
+}
+#wrap main .list .list1 img {}
+#wrap main .list .list1 p {}
+#wrap main .list .list2 {
+    display: flex; align-items: center; gap: 10px;
+    border-bottom: 0.5px solid #ccc; padding-bottom: 15px;
+    font-size: 0.938rem; margin-bottom: 20px;
+}
+#wrap main .list .list2 img {}
+#wrap main .list .list2 p {}
+#wrap main .list .list3 {
+    display: flex; align-items: center; gap: 10px;
+    border-bottom: 0.5px solid #ccc; padding-bottom: 15px;
+    font-size: 0.938rem;
+}
+#wrap main .list .list3 img {}
+#wrap main .list .list3 p {}
+#wrap #add {
+    position: absolute; right: 15px; bottom: 100px;
+}
+#wrap #add img {}
